@@ -13,33 +13,36 @@
 
   <!-- ================= HEADER ================= -->
   <header class="hero">
-    <div class="hero__id">
-      <div class="avatar" aria-hidden="true"><span>AR</span></div>
-      <div class="hero__name">
-        <p class="kicker">Curriculum Vitae · 2026</p>
+    <div class="hero__grid">
+      <div class="hero__id">
+        <p class="kicker">Curriculum Vitae <span>·</span> 2026</p>
         <h1>Ayaan Rahman</h1>
         <p class="hero__role">Software Engineer — Applied Machine Learning &amp; Data Systems</p>
-      </div>
-    </div>
 
-    <ul class="hero__contact">
-      <li>
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18v14H3z"/><path d="m3 6 9 7 9-7"/></svg>
-        <a href="mailto:ayaan.rahman@example.com">ayaan.rahman@example.com</a>
-      </li>
-      <li>
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h3l2 5-2.5 1.5a12 12 0 0 0 6 6L16 13l5 2v3a2 2 0 0 1-2 2A16 16 0 0 1 4 5a2 2 0 0 1 2-2z"/></svg>
-        <a href="tel:+15550182043">+1 (555) 018-2043</a>
-      </li>
-      <li>
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-5.5 7-11a7 7 0 0 0-14 0c0 5.5 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>
-        <span>Kuala Lumpur, Malaysia</span>
-      </li>
-      <li>
-        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.5 3 14 0 18M12 3c-3 3.5-3 14 0 18"/></svg>
-        <a href="https://ayaan.example.com">ayaan.example.com</a>
-      </li>
-    </ul>
+        <ul class="hero__contact">
+          <li>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18v14H3z"/><path d="m3 6 9 7 9-7"/></svg>
+            <a href="mailto:ayaan.rahman@example.com">ayaan.rahman@example.com</a>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h3l2 5-2.5 1.5a12 12 0 0 0 6 6L16 13l5 2v3a2 2 0 0 1-2 2A16 16 0 0 1 4 5a2 2 0 0 1 2-2z"/></svg>
+            <a href="tel:+15550182043">+1 (555) 018-2043</a>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-5.5 7-11a7 7 0 0 0-14 0c0 5.5 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>
+            <span>Kuala Lumpur, Malaysia</span>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.5 3 14 0 18M12 3c-3 3.5-3 14 0 18"/></svg>
+            <a href="https://ayaan.example.com">ayaan.example.com</a>
+          </li>
+        </ul>
+      </div>
+
+      <figure class="hero__photo">
+        <img src="assets/portrait.jpg" alt="Portrait photograph of Ayaan Rahman">
+      </figure>
+    </div>
   </header>
 
   <!-- ================= BODY ================= -->
@@ -79,6 +82,15 @@
       </section>
 
       <section class="block">
+        <h2 class="block__title"><span class="block__mark" aria-hidden="true"></span>Impact</h2>
+        <ul class="impact">
+          <li><b>1.2M</b><span>API requests a month served at a p95 of 240&nbsp;ms</span></li>
+          <li><b>35m</b><span>Model regression checks, down from six hours</span></li>
+          <li><b>0.74</b><span>Speech-emotion macro-F1, up from 0.61</span></li>
+        </ul>
+      </section>
+
+      <section class="block">
         <h2 class="block__title"><span class="block__mark" aria-hidden="true"></span>Languages</h2>
         <ul class="donuts">
           <li>
@@ -103,14 +115,6 @@
           <li>Systems thinking</li>
           <li>Clarity</li>
           <li>Mentoring</li>
-        </ul>
-      </section>
-
-      <section class="block">
-        <h2 class="block__title"><span class="block__mark" aria-hidden="true"></span>Achievements</h2>
-        <ul class="awards">
-          <li>Cut model regression checks from six hours to 35 minutes, unlocking weekly releases.</li>
-          <li>Lifted speech-emotion macro-F1 from 0.61 to 0.74 on a 40-hour call-centre corpus.</li>
         </ul>
       </section>
 
